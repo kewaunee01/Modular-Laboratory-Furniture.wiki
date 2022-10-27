@@ -1,0 +1,15 @@
+If you are facing a dilemma about what is the right way of choosing the perfect furniture for your laboratories, Kewaunee, the leader in laboratory furniture, offers you an easy way to shop directly in India. 
+
+Founded in 1906, Kewaunee Scientific Corporation is a recognized global leader in the design, manufacture, and installation of laboratory, healthcare, and technical furniture products. The Company's products include steel, wood, and laminate casework, fume hoods, adaptable modular systems, moveable workstations, stand-alone benches, biological safety cabinets, and epoxy resin work surfaces and sinks. 
+
+When you are searching for high-quality [lab furniture](https://www.kewaunee.in/laboratory-furniture.php), it is essential to select a lab furniture supplier of some repute. Since the quality of the lab equipment depends on the experience and services of the manufacturer and the materials used, it is recommended that you check out Kewaunee.in before making your ultimate choice. 
+
+Modular laboratory furniture from Kewaunee is recognized as designed to meet the needs of the modern laboratory, where flexibility and adjustability are essential. Kewaunee is a SEFA-certified lab furniture manufacturer for safety & quality. Kewaunee offers a wide range of lab furniture suitable for various applications and settings. The [modular laboratory furniture](https://www.kewaunee.in/laboratory-furniture.php) range at Kewaunee offers an adaptability choice (SEFA Class 1-8) and materials such as steel, wood, laminate, polypropylene, and more. 
+
+[Laboratory furniture manufacturers in India](https://www.kewaunee.in/laboratory-furniture.php) offers you products including the design, manufacture, and installation of Laboratory, Technical and Laminate furniture products. Laboratory furniture products at Kewaunee include both steel and wood cabinetry, fume hoods, adaptable modular systems, moveable workstations, environmentally friendly casework, biological safety cabinets, and epoxy resin counters and sinks. Technical furniture products include column systems, slotted-post systems, pedestal systems, and stand-alone benches. Laminate furniture includes laminate casework, systems, and related products for educational, healthcare, and industrial applications.  
+
+About Kewaunee: 
+
+Founded in 1906, Kewaunee Scientific Corporation is a recognized global leader in the design, manufacture, and installation of laboratory, healthcare, and technical furniture products. The Company's products include steel, wood, and laminate casework, fume hoods, adaptable modular systems, moveable workstations, stand-alone benches, biological safety cabinets, and epoxy resin work surfaces and sinks. 
+
+The Company's corporate headquarters are located in Statesville, North Carolina. Direct sales offices are located in the United States, India, Saudi Arabia, and Singapore. Three manufacturing facilities are located in Statesville serving the domestic and international markets, and one manufacturing facility is located in Bangalore, India serving the local and Asian markets. Visit www.kewaunee.in.
